@@ -1,0 +1,7 @@
+username,password,expected
+48200010.olympusssa.onmicrosoft.com@amer.teams.ms,9xFXgZQR@kdgj,success
+48200010.olympusssa.onmicrosoft.com@amer.teams.ms,wrong_password,error
+invalid_user@example.com,correct_password,error
+user@domain.com,123,error
+
+48200011.olympusssa.onmicrosoft.com@amer.teams.ms,9xFXgZQR@kdgj,error
