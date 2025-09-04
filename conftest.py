@@ -13,13 +13,15 @@ from selenium.webdriver.chrome.service import Service
 
 @pytest.fixture
 def driver():
-    chromedriver_path = 'C:\\Users\\ferozebasha.s\\Downloads\\chromedriver-win64\\chromedriver-win64\\chromedriver.exe'
+    #chromedriver_path = 'C:\\Users\\ferozebasha.s\\Downloads\\chromedriver-win64\\chromedriver-win64\\chromedriver.exe'
 
     # Create a Service object
-    service = Service(executable_path=chromedriver_path)
+    #service = Service(executable_path=chromedriver_path)
 
     # Initialize the Chrome WebDriver
-    driver = webdriver.Chrome(service=service)
+    #driver = webdriver.Chrome(service=service)
+    driver = webdriver.Chrome()
+
     driver.get("https://softwaredelivery-stg3.olympusmedical.com")
     yield driver
     driver.quit()
