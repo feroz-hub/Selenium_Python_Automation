@@ -22,6 +22,8 @@ def driver():
     #driver = webdriver.Chrome(service=service)
     driver = webdriver.Chrome()
 
-    driver.get("https://softwaredelivery-stg3.olympusmedical.com")
+    #driver.get("https://softwaredelivery-stg3.olympusmedical.com")
+    driver.get("https://softwaredelivery-dev.olympusmedical.com")
+
     yield driver
     driver.quit()

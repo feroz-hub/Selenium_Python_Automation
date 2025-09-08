@@ -6,8 +6,7 @@ from selenium.webdriver.support import expected_conditions as EC
 from utils.screenshot import take_screenshot
 import csv
 import pytest
-import sys
-import os
+
 def load_test_data():
     with open("logout_test_data.csv", newline="") as csvfile:
         reader = csv.DictReader(csvfile)
